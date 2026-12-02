@@ -1,0 +1,13 @@
+{
+  "schema": "events/v1/relay-receipt.schema.json",
+  "expect": {
+    "schema": "valid"
+  },
+  "note": "Receipt for a delivered send_message.",
+  "input": {
+    "message_id": "msg_01",
+    "to": "owner-login/harness-a",
+    "status": "delivered"
+  },
+  "canonical_sha256": "sha256:bfa407b794fd5721d6cb01df62b6ff9a7602d401cba5a8ef71afa28b7c268055"
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://true-line.ai/soul-contracts/events/v1/event-occurrence.schema.json",
+  "title": "Event Occurrence",
+  "description": "One MCP Events (io.modelcontextprotocol/events) EventOccurrence as Harbor delivers it in an events/poll result, a notifications/events/event params object, or an edge frame. data conforms to the payload schema named for its event type in events.md. The extension's optional position member and any other unknown members are tolerated, so the envelope can evolve additively.",
+  "type": "object",
+  "required": [
+    "eventId",
+    "name",
+    "timestamp",
+    "data"
+  ],
+  "properties": {
+    "eventId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "name": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)+$",
+      "maxLength": 128
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "data": {
+      "type": "object"
+    },
+    "_meta": {
+      "type": "object",
+      "properties": {
+        "ai.true-line/untrusted": {
+          "const": true
+        }
+      }
+    }
+  }
+}

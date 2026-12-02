@@ -1,0 +1,17 @@
+{
+  "schema": "events/v1/relay-receipt.schema.json",
+  "base": {
+    "fixture": "positive/relay-receipt.delivered.json",
+    "sha256": "sha256:d010f2d5b2ef03aab2d979c6eea15f8308818e4162b343ca3457554340124b7b"
+  },
+  "expect": {
+    "schema": "invalid"
+  },
+  "note": "A receipt never carries the message body.",
+  "input": {
+    "message_id": "msg_01",
+    "to": "owner-login/harness-a",
+    "status": "delivered",
+    "body": "build finished"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://true-line.ai/soul-contracts/events/v1/debug-heartbeat.schema.json",
+  "title": "debug.heartbeat payload",
+  "description": "Test event that fires every interval_seconds, for checking delivery, resume after a disconnect and catch-up.",
+  "type": "object",
+  "required": [
+    "seq",
+    "random",
+    "ts"
+  ],
+  "properties": {
+    "seq": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "interval_seconds": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 60
+    },
+    "random": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4294967295
+    },
+    "ts": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

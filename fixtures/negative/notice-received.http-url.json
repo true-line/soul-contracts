@@ -1,0 +1,30 @@
+{
+  "schema": "events/v1/notice-received.schema.json",
+  "base": {
+    "fixture": "positive/notice-received.mention.json",
+    "sha256": "sha256:2bcb855cd433aa3de68bc67e9fc0ac51c7c47aa5716cbb8375fa2218c987bc84"
+  },
+  "expect": {
+    "schema": "invalid"
+  },
+  "note": "Links are https only.",
+  "input": {
+    "id": "8a1f0c3e-1d2b-4c5d-9e8f-001122334455",
+    "harness": "harness-a",
+    "kind": "mention",
+    "event": "issue_comment",
+    "action": "created",
+    "types": [
+      "pr",
+      "comment"
+    ],
+    "repo": "example-org/example-repo",
+    "number": 42,
+    "url": "http://github.com/example-org/example-repo/pull/42",
+    "actor": "octo-user",
+    "reasons": [
+      "mention"
+    ],
+    "created_at": "2026-12-02T20:15:00Z"
+  }
+}

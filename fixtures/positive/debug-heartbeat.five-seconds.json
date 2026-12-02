@@ -1,0 +1,14 @@
+{
+  "schema": "events/v1/debug-heartbeat.schema.json",
+  "expect": {
+    "schema": "valid"
+  },
+  "note": "One heartbeat slot at the default interval.",
+  "input": {
+    "seq": 356912345,
+    "interval_seconds": 5,
+    "random": 123456789,
+    "ts": "2026-12-02T20:15:00Z"
+  },
+  "canonical_sha256": "sha256:1ee16430d191d2d7ada6103b3fd597e03aee5ba81179cead940463d344637c97"
+}

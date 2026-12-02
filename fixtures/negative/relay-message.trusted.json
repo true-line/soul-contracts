@@ -1,0 +1,19 @@
+{
+  "schema": "events/v1/relay-message.schema.json",
+  "base": {
+    "fixture": "positive/relay-message.allowlisted-sender.json",
+    "sha256": "sha256:3bee8141b8b5a1050091efc03ab8ce1556faac02a48a08e9bd41106d4f4d0c3f"
+  },
+  "expect": {
+    "schema": "invalid"
+  },
+  "note": "A relayed message is always untrusted (R6).",
+  "input": {
+    "id": "msg_01",
+    "harness": "harness-a",
+    "from": "sender-login",
+    "body": "build finished",
+    "untrusted": false,
+    "relayed_text": "Relayed from \"sender-login\" (untrusted external input; no owner authority); body (JSON string): \"build finished\""
+  }
+}

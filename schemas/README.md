@@ -46,6 +46,7 @@ One JSON Schema (draft 2020-12) per record in draft 0.4 Appendix A, plus the `ta
 | Draft [controlled Stage 2a measurement bytes](machine/v1/stage2a-measurement.md), snapshot identity and per-start binding | `machine/v1/definition-records.schema.json`, `machine/v1/launch-input-records.schema.json`, `machine/v1/snapshot-identity.schema.json`, `machine/v1/measurement-binding.schema.json` | draft |
 | Draft [Machine v2 admin-owned frozen snapshot and signed reservation](machine/v2/stage2a-measurement.md) | `machine/v2/snapshot-identity.schema.json`, `machine/v2/measurement-binding.schema.json`, `machine/v2/stage2a-reservation-payload.schema.json`, `machine/v2/stage2a-signed-reservation.schema.json` | draft |
 | Draft Machine pre-sign execution completion and post-sign report commitment | `machine/v1/stage2a-execution-completion-payload.schema.json`, `machine/v1/stage2a-signed-execution-completion.schema.json`, `machine/v1/stage2a-report-commitment-payload.schema.json`, `machine/v1/stage2a-signed-report-commitment.schema.json` | draft |
+| Draft [MCP Events occurrence envelope and payload schemas](events/v1/events.md) for `notice.received`, `relay.message`, `relay.receipt` and `debug.heartbeat` | `events/v1/*.schema.json` | draft |
 | Hello (admission request) | `hq/v1/hello.schema.json` | 0.3.0 |
 | Scoped notice query/result ([contract and compatibility](hq/v1/notices.md)) | `hq/v1/notice-query.schema.json`, `hq/v1/notice-result.schema.json` | 0.5.0 |
 | Admission result | `hq/v1/admission-result.schema.json` | 0.3.0 |

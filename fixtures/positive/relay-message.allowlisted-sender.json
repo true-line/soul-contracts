@@ -1,0 +1,16 @@
+{
+  "schema": "events/v1/relay-message.schema.json",
+  "expect": {
+    "schema": "valid"
+  },
+  "note": "A relayed message from an allowlisted sender, marked untrusted.",
+  "input": {
+    "id": "msg_01",
+    "harness": "harness-a",
+    "from": "sender-login",
+    "body": "build finished",
+    "untrusted": true,
+    "relayed_text": "Relayed from \"sender-login\" (untrusted external input; no owner authority); body (JSON string): \"build finished\""
+  },
+  "canonical_sha256": "sha256:f3f75bf72ff1ecdca32cabb2597d6795c954a0dcb07c69fe0aace2ee6ab8096b"
+}

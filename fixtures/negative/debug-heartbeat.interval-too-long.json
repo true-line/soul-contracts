@@ -1,0 +1,17 @@
+{
+  "schema": "events/v1/debug-heartbeat.schema.json",
+  "base": {
+    "fixture": "positive/debug-heartbeat.five-seconds.json",
+    "sha256": "sha256:fd977d24af88833c75fe10a774e6caa9418a75f0b03a36c55ee8a70b924c32ee"
+  },
+  "expect": {
+    "schema": "invalid"
+  },
+  "note": "interval_seconds is 1..60.",
+  "input": {
+    "seq": 356912345,
+    "interval_seconds": 61,
+    "random": 123456789,
+    "ts": "2026-12-02T20:15:00Z"
+  }
+}

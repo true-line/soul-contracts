@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+Add draft `events/v1` for the `events-v1` seam (platform PDR-0137): the MCP
+Events occurrence envelope and payload schemas for `notice.received`,
+`relay.message`, `relay.receipt` and `debug.heartbeat`, with one positive and
+one negative fixture each.
+
 Add draft portable package core-v1 records and the unsigned Appendix C digest,
 identity, checkpoint and refusal vectors.
 

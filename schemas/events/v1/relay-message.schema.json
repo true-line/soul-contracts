@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://true-line.ai/soul-contracts/events/v1/relay-message.schema.json",
+  "title": "relay.message payload",
+  "description": "A message relayed to one of the subscriber's harnesses by an allowlisted sender. The body is untrusted external input with no owner authority; the occurrence carries _meta ai.true-line/untrusted true.",
+  "type": "object",
+  "required": [
+    "id",
+    "harness",
+    "from",
+    "body",
+    "untrusted"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "harness": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[a-z0-9][a-z0-9._-]{0,63}$"
+    },
+    "from": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 104,
+      "description": "sender login, or <login>/<harness> for a device send"
+    },
+    "body": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 16384
+    },
+    "correlation": {
+      "type": "string",
+      "maxLength": 128
+    },
+    "reply_to": {
+      "type": "string",
+      "maxLength": 128
+    },
+    "via": {
+      "const": "device"
+    },
+    "untrusted": {
+      "const": true
+    },
+    "relayed_text": {
+      "type": "string"
+    }
+  }
+}

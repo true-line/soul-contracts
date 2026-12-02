@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://true-line.ai/soul-contracts/events/v1/relay-receipt.schema.json",
+  "title": "relay.receipt payload",
+  "description": "Delivery receipt for a message the subscriber sent with send_message. Never carries the message body.",
+  "type": "object",
+  "required": [
+    "message_id",
+    "to",
+    "status"
+  ],
+  "properties": {
+    "message_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "to": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 104
+    },
+    "status": {
+      "enum": [
+        "delivered",
+        "undeliverable"
+      ]
+    },
+    "reason": {
+      "type": "string",
+      "maxLength": 64
+    },
+    "correlation": {
+      "type": "string",
+      "maxLength": 128
+    },
+    "via": {
+      "const": "device"
+    },
+    "from": {
+      "type": "string",
+      "maxLength": 104
+    }
+  },
+  "not": {
+    "required": [
+      "body"
+    ]
+  }
+}

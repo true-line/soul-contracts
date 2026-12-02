@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://true-line.ai/soul-contracts/events/v1/notice-received.schema.json",
+  "title": "notice.received payload",
+  "description": "A notice was queued for a harness. Wake hint only: it carries identifiers, never the notice text or title, and never leases or consumes the notice. Read and claim it with peek_notices or take_notices by id.",
+  "type": "object",
+  "required": [
+    "id",
+    "harness",
+    "kind",
+    "repo",
+    "types",
+    "created_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "notice id, as returned by peek_notices and take_notices"
+    },
+    "harness": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[a-z0-9][a-z0-9._-]{0,63}$"
+    },
+    "kind": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 96,
+      "description": "event.action, or mention / review_requested"
+    },
+    "event": {
+      "type": "string",
+      "maxLength": 64
+    },
+    "action": {
+      "type": "string",
+      "maxLength": 64
+    },
+    "types": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "discussion",
+          "issue",
+          "pr",
+          "comment",
+          "review"
+        ]
+      }
+    },
+    "repo": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$",
+      "maxLength": 200
+    },
+    "number": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://",
+      "maxLength": 2048
+    },
+    "actor": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 39,
+      "pattern": "^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$"
+    },
+    "reasons": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 64
+      },
+      "maxItems": 16
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

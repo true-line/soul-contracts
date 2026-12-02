@@ -1,0 +1,32 @@
+{
+  "schema": "events/v1/event-occurrence.schema.json",
+  "expect": {
+    "schema": "valid"
+  },
+  "note": "A notice.received occurrence as delivered on a push stream, data per notice-received.",
+  "input": {
+    "eventId": "8a1f0c3e-1d2b-4c5d-9e8f-001122334455",
+    "name": "notice.received",
+    "timestamp": "2026-12-02T20:15:00Z",
+    "data": {
+      "id": "8a1f0c3e-1d2b-4c5d-9e8f-001122334455",
+      "harness": "harness-a",
+      "kind": "mention",
+      "event": "issue_comment",
+      "action": "created",
+      "types": [
+        "pr",
+        "comment"
+      ],
+      "repo": "example-org/example-repo",
+      "number": 42,
+      "url": "https://github.com/example-org/example-repo/pull/42#issuecomment-1",
+      "actor": "octo-user",
+      "reasons": [
+        "mention"
+      ],
+      "created_at": "2026-12-02T20:15:00Z"
+    }
+  },
+  "canonical_sha256": "sha256:e7ea48723c6debd835990352714e3c4109a4c9aa01611794110a7484dfda7766"
+}
